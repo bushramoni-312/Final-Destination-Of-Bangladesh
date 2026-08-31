@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty of Bangladesh | Discover the Beauty, Culture & Heritage of Bangladesh</title>
+<meta name="description" content="Explore the breathtaking destinations, culture, food, heritage and hidden gems of Bangladesh with Beauty of Bangladesh.">
+<meta name="keywords" content="Bangladesh travel, Cox's Bazar, Sundarbans, Sylhet, Sajek Valley, Bandarban, Sonargaon, Bangladeshi food, Bangladesh culture">
+<meta property="og:title" content="Beauty of Bangladesh | Discover the Beauty, Culture & Heritage of Bangladesh">
+<meta property="og:description" content="A travel and lifestyle blog dedicated to discovering and showcasing the beauty of Bangladesh.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Cox's_bazar_17.jpg?width=1200">
+<link rel="preconnect" href="https://commons.wikimedia.org">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ SKIP LINK (Accessibility) ============ -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- ============ NAVIGATION BAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-brand">Beauty of <span>Bangladesh</span></a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+      <a href="#home" class="nav-link active-link">Home</a>
+      <a href="#destinations" class="nav-link">Destinations</a>
+      <a href="#culture" class="nav-link">Culture</a>
+      <a href="#food" class="nav-link">Food</a>
+      <a href="#seasons" class="nav-link">Nature</a>
+      <a href="#travel-tips" class="nav-link">Travel Tips</a>
+      <a href="#about" class="nav-link">About</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Open search">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn" id="darkModeToggle" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" id="themeIcon"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+      </button>
+      <a href="#destinations" class="btn btn-cta">Explore Bangladesh</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SEARCH OVERLAY ============ -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <button class="search-close" id="searchClose" aria-label="Close search">&times;</button>
+    <input type="text" id="searchInput" placeholder="Search destinations, food, culture, stories..." autocomplete="off">
+    <div id="searchResults" class="search-results"></div>
+  </div>
+</div>
+
+<main id="main-content">
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="home">
+    <div class="hero-bg" style="background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Cox%27s_bazar_17.jpg?width=1920');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal-on-load">
+      <p class="hero-label">Explore Bangladesh</p>
+      <h1 class="hero-heading">Discover the Beauty of Bangladesh</h1>
+      <p class="hero-sub">From endless green landscapes and peaceful rivers to ancient heritage and vibrant culture — discover the Bangladesh beyond the ordinary.</p>
+      <div class="hero-buttons">
+        <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+        <a href="#blog" class="btn btn-secondary">Read Our Stories</a>
+      </div>
+    </div>
+    <a href="#destinations" class="scroll-indicator" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ FEATURED DESTINATIONS ============ -->
+  <section class="section" id="destinations">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Explore the Most Beautiful Places in Bangladesh</h2>
+        <p>From golden shorelines to misty hill valleys, let these remarkable destinations introduce you to a country of endless natural wonder.</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="beach">Beaches</button>
+        <button class="filter-btn" data-filter="mountains">Mountains</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="heritage">Heritage</button>
+        <button class="filter-btn" data-filter="adventure">Adventure</button>
+      </div>
+
+      <div class="card-grid destination-grid" id="destinationGrid">
+
+        <article class="card destination-card reveal" data-category="beach">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cox%27s_bazar_17.jpg?width=800" alt="Golden sand and waves at Cox's Bazar, the world's longest natural sea beach">
+            <span class="badge">Beach</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">Chattogram Division</p>
+            <h3>Cox's Bazar</h3>
+            <p>The longest natural sea beach on Earth, stretching 120 unbroken kilometres along the Bay of Bengal.</p>
+            <a class="link-btn" href="pages/coxsbazar.html">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card destination-card reveal" data-category="nature">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Beauty_of_Mangrove_Bangladesh.jpg?width=800" alt="Dense mangrove forest and waterway inside the Sundarbans">
+            <span class="badge">Nature</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">Khulna Division</p>
+            <h3>Sundarbans</h3>
+            <p>The world's largest mangrove forest, home to the elusive Royal Bengal Tiger and a maze of tidal rivers.</p>
+            <a class="link-btn" href="pages/sundarbans.html">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card destination-card reveal" data-category="mountains nature" data-filter-extra="nature">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tea_Garden_Srimongol_Sylhet_Bangladesh_2.JPG?width=800" alt="Rolling green tea gardens in Sylhet">
+            <span class="badge">Hills &amp; Nature</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">Sylhet Division</p>
+            <h3>Sylhet</h3>
+            <p>Rolling tea gardens, low hills and hidden waterfalls give this region its calm, emerald character.</p>
+            <a class="link-btn" href="pages/sylhet.html">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card destination-card reveal" data-category="mountains">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sajek_Valley_01.jpg?width=800" alt="Clouds resting over the hills of Sajek Valley">
+            <span class="badge">Mountains</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">Rangamati Hill Tracts</p>
+            <h3>Sajek Valley</h3>
+            <p>Known as the "Queen of Hills," where clouds drift below the peaks and sunrises feel endless.</p>
+            <a class="link-btn" href="pages/sajek.html">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card destination-card reveal" data-category="adventure">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nafakhum_Falls.JPG?width=800" alt="Nafakhum waterfall crashing over rocks in Bandarban">
+            <span class="badge">Adventure</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">Chattogram Hill Tracts</p>
+            <h3>Bandarban</h3>
+            <p>Steep hills, remote waterfalls like Nafakhum, and the living culture of indigenous hill communities.</p>
+            <a class="link-btn" href="pages/bandarban.html">Read More →</a>
+          </div>
+        </article>
+
+        <article class="card destination-card reveal" data-category="heritage">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Panam_City_(24203371802).jpg?width=800" alt="Weathered colonial-era merchant houses of Panam City, Sonargaon">
+            <span class="badge">Heritage</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">Narayanganj District</p>
+            <h3>Sonargaon</h3>
+            <p>The ancient capital of Bengal, where the ghostly merchant houses of Panam Nagar still line a single street.</p>
+            <a class="link-btn" href="pages/sonargaon.html">Read More →</a>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-results" id="noDestinations" hidden>No destinations match this filter yet.</p>
+    </div>
+  </section>
+
+  <!-- ============ BANGLADESH BY SEASON ============ -->
+  <section class="section section-alt" id="seasons">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Bangladesh Through the Seasons</h2>
+        <p>Six seasons weave through this land, but here are the four moods travelers feel most.</p>
+      </div>
+      <div class="card-grid season-grid">
+        <article class="card season-card reveal">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tea_Garden_in_Malini_chora_Sylhet_Bangladesh.JPG?width=700" alt="Misty winter morning over green hills">
+          </div>
+          <div class="card-body">
+            <h3>Winter</h3>
+            <p>Cool mornings, village landscapes and peaceful travel across the countryside.</p>
+            <a href="#destinations" class="text-link">Explore →</a>
+          </div>
+        </article>
+        <article class="card season-card reveal">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tea_Garden_Srimongol_Sylhet_Bangladesh_4.JPG?width=700" alt="Fresh green tea garden foliage in spring">
+          </div>
+          <div class="card-body">
+            <h3>Spring</h3>
+            <p>Colorful flowers, fresh greenery and pleasant weather across the tea estates.</p>
+            <a href="#destinations" class="text-link">Explore →</a>
+          </div>
+        </article>
+        <article class="card season-card reveal">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Sundarban_Landscape_as_seen_from_Boat.jpg?width=700" alt="A boat travels a swollen river during the monsoon">
+          </div>
+          <div class="card-body">
+            <h3>Monsoon</h3>
+            <p>Rainy rivers, green landscapes and rushing waterfalls fill the land with life.</p>
+            <a href="#destinations" class="text-link">Explore →</a>
+          </div>
+        </article>
+        <article class="card season-card reveal">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sajek_Valley_Rangamati_3.jpg?width=700" alt="Clear autumn sky with white clouds over the hills">
+          </div>
+          <div class="card-body">
+            <h3>Autumn</h3>
+            <p>Clear skies, white clouds and golden sunlight settle over the valleys.</p>
+            <a href="#destinations" class="text-link">Explore →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CULTURE & HERITAGE ============ -->
+  <section class="section" id="culture">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Stories of Our Culture</h2>
+        <p>Bangladesh's identity lives in its festivals, its music, its handmade crafts and its ancient architecture.</p>
+      </div>
+      <div class="card-grid culture-grid">
+        <article class="card culture-card reveal">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pahela_Baishakh_Panta_Ilish.jpg?width=700" alt="Panta Ilish served during Pahela Baishakh festival celebrations">
+          </div>
+          <div class="card-body">
+            <h3>Traditional Festivals</h3>
+            <p>From Pahela Baishakh to Nabanna, the Bengali calendar is marked by color, food and community.</p>
+            <button class="link-btn" data-story="festivals">Read Story →</button>
+          </div>
+        </article>
+        <article class="card culture-card reveal">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Puran_Dhaka_Ifter_Bazar_06.jpg?width=700" alt="A lively market scene in Old Dhaka">
+          </div>
+          <div class="card-body">
+            <h3>Folk Music</h3>
+            <p>The soulful sound of Baul and Bhatiali songs still drifts across riverside villages.</p>
+            <button class="link-btn" data-story="music">Read Story →</button>
+          </div>
+        </article>
+        <article class="card culture-card reveal">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nakshi_pitha.jpg?width=700" alt="Handcrafted nakshi pitha, an example of Bengali folk artistry">
+          </div>
+          <div class="card-body">
+            <h3>Traditional Crafts</h3>
+            <p>Nakshi kantha embroidery, terracotta work and hand-painted rickshaw art define local artistry.</p>
+            <button class="link-btn" data-story="crafts">Read Story →</button>
+          </div>
+        </article>
+        <article class="card culture-card reveal">
+          <div class="card-img">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Panam_Bridge,_Sonargaon_(116).jpg?width=700" alt="Historic bridge and merchant houses near Panam City, Sonargaon">
+          </div>
+          <div class="card-body">
+            <h3>Historic Architecture</h3>
+            <p>Mughal mosques, colonial merchant houses and terracotta temples trace centuries of history.</p>
+            <button class="link-btn" data-story="architecture">Read Story →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TASTE OF BANGLADESH ============ -->
+  <section class="section section-alt" id="food">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Taste of Bangladesh</h2>
+        <p>Bengali cuisine is bold, fragrant and built around rice, fish and generous spice.</p>
+      </div>
+      <div class="card-grid food-grid">
+        <article class="card food-card reveal">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kacchi_Biriyani_with_boiled_egg.jpg?width=700" alt="A plate of Kacchi Biryani with boiled egg"></div>
+          <div class="card-body">
+            <h3>Biryani</h3>
+            <p>Slow-cooked basmati rice layered with marinated meat, potatoes and warm spice.</p>
+            <button class="link-btn" data-story="biryani">Discover →</button>
+          </div>
+        </article>
+        <article class="card food-card reveal">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Panta_Ilish.jpg?width=700" alt="Panta Ilish, fermented rice served with fried hilsa fish"></div>
+          <div class="card-body">
+            <h3>Panta Ilish</h3>
+            <p>Fermented rice served with fried hilsa, the iconic dish of Pahela Baishakh mornings.</p>
+            <button class="link-btn" data-story="pantailish">Discover →</button>
+          </div>
+        </article>
+        <article class="card food-card reveal">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nakshi_pitha.jpg?width=700" alt="Handmade Bengali rice cake, or pitha"></div>
+          <div class="card-body">
+            <h3>Bhapa Pitha</h3>
+            <p>Steamed rice cakes filled with jaggery and coconut, a beloved winter treat.</p>
+            <button class="link-btn" data-story="pitha">Discover →</button>
+          </div>
+        </article>
+        <article class="card food-card reveal">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bangali_Fuchka.jpg?width=700" alt="Fuchka, a popular crispy street food snack"></div>
+          <div class="card-body">
+            <h3>Fuchka</h3>
+            <p>Crisp hollow shells filled with spiced potato and tangy tamarind water — street food royalty.</p>
+            <button class="link-btn" data-story="fuchka">Discover →</button>
+          </div>
+        </article>
+        <article class="card food-card reveal">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kochupata_Chingri_Bhape.jpg?width=700" alt="A traditional Bengali steamed shrimp dish"></div>
+          <div class="card-body">
+            <h3>Chingri Malai Curry</h3>
+            <p>Plump prawns simmered gently in a rich, fragrant coconut milk gravy.</p>
+            <button class="link-btn" data-story="chingri">Discover →</button>
+          </div>
+        </article>
+        <article class="card food-card reveal">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Khasir_Rejala_Bangladesh.jpg?width=700" alt="A rich, dark slow-cooked Bengali meat curry"></div>
+          <div class="card-body">
+            <h3>Beef Kala Bhuna</h3>
+            <p>Beef slow-fried with layered spice until dark and deeply flavourful — a Chattogram classic.</p>
+            <button class="link-btn" data-story="kalabhuna">Discover →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED STORY ============ -->
+  <section class="section featured-story">
+    <div class="container featured-grid reveal">
+      <div class="featured-img">
+        <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Sundarban_Landscape_as_seen_from_Boat.jpg?width=1000" alt="A wooden boat travels through a Sundarbans waterway at dusk">
+      </div>
+      <div class="featured-text">
+        <p class="eyebrow-quiet">Travel Story</p>
+        <h2>A Journey Through the Heart of Bangladesh</h2>
+        <p>Our route began on a wooden boat sliding through the narrow channels of the Sundarbans, mist rising off the water as kingfishers darted between the mangrove roots. Days later, the same journey carried us into the hills of Bandarban, where terraced paths gave way to waterfalls and villages perched above the clouds. Between the rivers and the ridgelines, Bangladesh reveals itself slowly — in tea pickers' songs, in fishermen's nets, in the quiet hospitality of every home along the way.</p>
+        <a href="#blog" class="btn btn-primary">Read Full Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRAVEL STORIES / BLOG ============ -->
+  <section class="section section-alt" id="blog">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Latest Travel Stories</h2>
+        <p>Field notes, guides and reflections from the roads, rivers and hills of Bangladesh.</p>
+      </div>
+      <div class="card-grid blog-grid">
+
+        <article class="card blog-card reveal" data-title="7 Hidden Places in Bangladesh You Should Visit" data-category="Destinations">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sajek_Valley_01.jpg?width=700" alt="A quiet hidden valley in the hill tracts"></div>
+          <div class="card-body">
+            <p class="blog-meta"><span>Destinations</span> · <span>May 12, 2026</span></p>
+            <h3>7 Hidden Places in Bangladesh You Should Visit</h3>
+            <p>Beyond the famous names lie quiet valleys, forgotten rivers and villages worth the detour.</p>
+            <button class="link-btn" data-story="hidden">Read Article →</button>
+          </div>
+        </article>
+
+        <article class="card blog-card reveal" data-title="A Journey Through the Sundarbans" data-category="Nature">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Beauty_of_Mangrove_Bangladesh.jpg?width=700" alt="Sundarbans mangrove waterway"></div>
+          <div class="card-body">
+            <p class="blog-meta"><span>Nature</span> · <span>April 28, 2026</span></p>
+            <h3>A Journey Through the Sundarbans</h3>
+            <p>Three days navigating the world's largest mangrove forest, tiger tracks and all.</p>
+            <a class="link-btn" href="pages/sundarbans.html">Read Article →</a>
+          </div>
+        </article>
+
+        <article class="card blog-card reveal" data-title="Why Cox's Bazar Should Be on Your Travel List" data-category="Beach">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cox%27s_bazar_17.jpg?width=700" alt="Sunset over Cox's Bazar beach"></div>
+          <div class="card-body">
+            <p class="blog-meta"><span>Beach</span> · <span>April 10, 2026</span></p>
+            <h3>Why Cox's Bazar Should Be on Your Travel List</h3>
+            <p>120 kilometres of open shoreline, fresh seafood and some of the best sunsets in Asia.</p>
+            <a class="link-btn" href="pages/coxsbazar.html">Read Article →</a>
+          </div>
+        </article>
+
+        <article class="card blog-card reveal" data-title="Exploring the Green Tea Gardens of Sylhet" data-category="Nature">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tea_Garden_Srimongol_Sylhet_Bangladesh_2.JPG?width=700" alt="Tea pickers among rows of tea bushes in Sylhet"></div>
+          <div class="card-body">
+            <p class="blog-meta"><span>Nature</span> · <span>March 22, 2026</span></p>
+            <h3>Exploring the Green Tea Gardens of Sylhet</h3>
+            <p>A slow walk through Srimangal's rolling estates, one cup of five-layer tea at a time.</p>
+            <a class="link-btn" href="pages/sylhet.html">Read Article →</a>
+          </div>
+        </article>
+
+        <article class="card blog-card reveal" data-title="A Weekend Adventure in Bandarban" data-category="Adventure">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nafakhum_Falls.JPG?width=700" alt="Hikers approaching Nafakhum waterfall"></div>
+          <div class="card-body">
+            <p class="blog-meta"><span>Adventure</span> · <span>March 3, 2026</span></p>
+            <h3>A Weekend Adventure in Bandarban</h3>
+            <p>Hill trails, river crossings and a waterfall worth every blistered step to reach.</p>
+            <a class="link-btn" href="pages/bandarban.html">Read Article →</a>
+          </div>
+        </article>
+
+        <article class="card blog-card reveal" data-title="Discovering the History of Sonargaon" data-category="Heritage">
+          <div class="card-img"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Panam_City_(24203371802).jpg?width=700" alt="Old merchant houses along Panam Nagar's main street"></div>
+          <div class="card-body">
+            <p class="blog-meta"><span>Heritage</span> · <span>February 15, 2026</span></p>
+            <h3>Discovering the History of Sonargaon</h3>
+            <p>Walking the single street of Panam Nagar, once the trading capital of medieval Bengal.</p>
+            <a class="link-btn" href="pages/sonargaon.html">Read Article →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRAVEL TIPS ============ -->
+  <section class="section" id="travel-tips">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Travel Smart in Bangladesh</h2>
+        <p>A little preparation goes a long way. Here's what every visitor should know before setting out.</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip-card reveal">
+          <div class="tip-icon">☀️</div>
+          <h3>Best Time to Travel</h3>
+          <p>November to February brings cool, dry weather — ideal for both beaches and hill trekking.</p>
+        </div>
+        <div class="tip-card reveal">
+          <div class="tip-icon">🚌</div>
+          <h3>Transportation</h3>
+          <p>Domestic flights, trains and long-distance buses connect most major destinations affordably.</p>
+        </div>
+        <div class="tip-card reveal">
+          <div class="tip-icon">💰</div>
+          <h3>Budget Planning</h3>
+          <p>Bangladesh remains one of the most affordable travel destinations in South Asia.</p>
+        </div>
+        <div class="tip-card reveal">
+          <div class="tip-icon">🍛</div>
+          <h3>Local Food</h3>
+          <p>Try street food from busy, high-turnover stalls and drink bottled or boiled water.</p>
+        </div>
+        <div class="tip-card reveal">
+          <div class="tip-icon">🛡️</div>
+          <h3>Safety Tips</h3>
+          <p>Keep copies of your documents, avoid isolated beaches after dark, and travel with a local guide in remote hill areas.</p>
+        </div>
+        <div class="tip-card reveal">
+          <div class="tip-icon">🎒</div>
+          <h3>What to Pack</h3>
+          <p>Light breathable clothing, a rain layer for monsoon season, and modest wear for rural and religious sites.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-box reveal">
+        <h2>Stay Inspired</h2>
+        <p>Get the latest travel stories, hidden destinations and beautiful moments from Bangladesh delivered to your inbox.</p>
+        <form id="newsletterForm" class="newsletter-form" novalidate>
+          <div class="form-field">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address" aria-label="Email address">
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+          <p class="form-message" id="newsletterMessage" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid reveal">
+      <div class="about-img">
+        <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tea_Garden_Srimongol_Sylhet_Bangladesh_4.JPG?width=900" alt="Green tea garden landscape representing the spirit of Bangladesh">
+      </div>
+      <div class="about-text">
+        <p class="eyebrow-quiet">About Beauty of Bangladesh</p>
+        <h2>Sharing a Country Too Often Overlooked</h2>
+        <p>Beauty of Bangladesh was created to showcase this country's natural beauty, culture, heritage, food and travel experiences to both local and international audiences — the beaches, forests, hills and cities that rarely make it into the global travel conversation.</p>
+        <div class="about-points">
+          <div>
+            <h4>Our Mission</h4>
+            <p>To document Bangladesh honestly and beautifully, one destination and one story at a time.</p>
+          </div>
+          <div>
+            <h4>Our Vision</h4>
+            <p>A Bangladesh recognised globally for its landscapes, culture and warmth, not just its size.</p>
+          </div>
+          <div>
+            <h4>Why We Exist</h4>
+            <p>Because the Sundarbans, Sajek and Sonargaon deserve the same spotlight as any world-famous destination.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Get in Touch</h2>
+        <p>Questions, story ideas or travel tips of your own? We'd love to hear from you.</p>
+      </div>
+      <form id="contactForm" class="contact-form reveal" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="contactName">Name</label>
+            <input type="text" id="contactName" name="name">
+            <span class="field-error" id="errName"></span>
+          </div>
+          <div class="form-field">
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" name="email">
+            <span class="field-error" id="errEmail"></span>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="contactSubject">Subject</label>
+          <input type="text" id="contactSubject" name="subject">
+          <span class="field-error" id="errSubject"></span>
+        </div>
+        <div class="form-field">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" name="message" rows="5"></textarea>
+          <span class="field-error" id="errMessage"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-message" id="contactFormMessage" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <p class="footer-logo">Beauty of <span>Bangladesh</span></p>
+      <p>A travel and lifestyle blog dedicated to discovering and showcasing the beauty of Bangladesh — its land, its culture and its people.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="YouTube">YT</a>
+        <a href="#" aria-label="Pinterest">PN</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#culture">Culture</a>
+      <a href="#food">Food</a>
+      <a href="#seasons">Nature</a>
+      <a href="#travel-tips">Travel Tips</a>
+      <a href="#about">About</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>hello@beautyofbangladesh.com</p>
+      <p>+880 1XXX-XXXXXX</p>
+      <p>Dhaka, Bangladesh</p>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 Beauty of Bangladesh. All Rights Reserved.</p>
+</footer>
+
+<button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
